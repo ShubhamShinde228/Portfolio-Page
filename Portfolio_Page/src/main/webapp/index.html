@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham | Java Developer & MCA Student</title>
+    <meta name="description" content="Portfolio of Shubham, a final-year MCA student and aspiring Java Developer. View my projects, skills, and resume.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- AOS Animations CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top transition-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#hero">
+                <span class="text-primary">&lt;</span>Shubham <span class="text-primary">/&gt;</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <button id="theme-toggle" class="btn btn-outline-primary btn-sm rounded-circle theme-btn" aria-label="Toggle Dark Mode">
+                            <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero d-flex align-items-center min-vh-100">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container position-relative z-1">
+            <div class="row align-items-center">
+                <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
+                    <p class="text-primary fw-semibold mb-2 hello-badge">👋 Welcome to my portfolio</p>
+                    <h1 class="display-3 fw-bold mb-3 hero-title">
+                        Hi, I'm <span class="text-gradient">Shubham</span>
+                    </h1>
+                    <h2 class="h3 fw-normal text-muted mb-4 type-wrap">
+                        I am a <span class="typing-text text-dark-mode">Java Developer | MCA Student</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="lead text-muted mb-5 hero-desc">
+                        Passionate about crafting robust backend solutions and intuitive web applications. 
+                        Actively seeking opportunities to build impactful software.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm btn-hover-elevate">
+                            View Projects
+                        </a>
+                        <a href="#resume" class="btn btn-outline-dark btn-lg rounded-pill px-4 btn-hover-elevate">
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5 order-1 order-lg-2 mb-5 mb-lg-0 text-center" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="hero-image-wrapper mx-auto">
+                        <!-- Profile image with smooth fallback if file is not found -->
+                        <div class="image-placeholder d-flex align-items-center justify-content-center bg-light text-muted">
+                            <img src="assets/images/identisizeimg.png" alt="Shubham Profile" class="hero-img img-fluid" onerror="this.style.display='none';">
+                            <div class="fallback-icon w-100 h-100 d-flex align-items-center justify-content-center">
+                                <i class="bi bi-person-circle display-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light-alt section-target">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="divider mx-auto mb-4"></div>
+                </div>
+            </div>
+            
+            <div class="row align-items-center gx-5">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right" data-aos-delay="100">
+                    <div class="about-card p-4 rounded-4 shadow-sm bg-surface">
+                        <h3 class="h4 mb-3">Career Objective</h3>
+                        <p class="text-muted">
+                            To secure a challenging position as a Java Developer where I can apply my analytical skills, solid technical foundation, and passion for problem-solving to contribute to organizational growth and build innovative software solutions.
+                        </p>
+                        <div class="mt-4 pt-4 border-top">
+                            <h4 class="h5 mb-3">Key Strengths</h4>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> Strong Problem-Solving Skills</li>
+                                <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> Quick Learner & Adaptable</li>
+                                <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> Effective Teamwork & Collaboration</li>
+                                <li><i class="bi bi-check2-circle text-primary me-2"></i> Detail-Oriented Development</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="h4 mb-4">Education Journey</h3>
+                    <div class="timeline position-relative ps-4 ms-2">
+                        <!-- Education 1 -->
+                        <div class="timeline-item mb-4 position-relative">
+                            <div class="timeline-dot bg-primary position-absolute rounded-circle mt-1"></div>
+                            <h4 class="h5 mb-1">Master of Computer Applications (MCA)</h4>
+                            <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>2022 - Present | [University Name]</p>
+                            <p class="text-muted mb-0">Currently in final year. Focusing on Enterprise Java, Advanced Database Management, and Software Engineering principles. Maintaining a strong academic record.</p>
+                        </div>
+                        
+                        <!-- Education 2 -->
+                        <div class="timeline-item position-relative">
+                            <div class="timeline-dot bg-primary position-absolute rounded-circle mt-1"></div>
+                            <h4 class="h5 mb-1">Bachelor of Computer Applications (BCA) / B.Sc CS</h4>
+                            <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>[Start Year] - [End Year] | [University Name]</p>
+                            <p class="text-muted mb-0">Developed strong foundational knowledge in programming logic, data structures, and computer organization.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding section-target">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="divider mx-auto mb-4"></div>
+                    <p class="text-muted">A comprehensive overview of my technical expertise and technologies I work with.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Programming -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-surface shadow-sm text-center card-hover">
+                        <div class="skill-icon bg-primary-subtle text-primary mb-3 mx-auto rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="bi bi-code-slash fs-3"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Programming</h3>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="badge bg-light text-dark border">Java (Core & Adv)</span>
+                            <span class="badge bg-light text-dark border">Python</span>
+                            <span class="badge bg-light text-dark border">C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-surface shadow-sm text-center card-hover">
+                        <div class="skill-icon bg-success-subtle text-success mb-3 mx-auto rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="bi bi-browser-chrome fs-3"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Web Technologies</h3>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="badge bg-light text-dark border">HTML5 / CSS3</span>
+                            <span class="badge bg-light text-dark border">JavaScript</span>
+                            <span class="badge bg-light text-dark border">Bootstrap 5</span>
+                            <span class="badge bg-light text-dark border">JSP & Servlets</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-surface shadow-sm text-center card-hover">
+                        <div class="skill-icon bg-warning-subtle text-warning mb-3 mx-auto rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="bi bi-database fs-3"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Databases</h3>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="badge bg-light text-dark border">MySQL</span>
+                            <span class="badge bg-light text-dark border">SQL Queries</span>
+                            <span class="badge bg-light text-dark border">JDBC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-surface shadow-sm text-center card-hover">
+                        <div class="skill-icon bg-info-subtle text-info mb-3 mx-auto rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="bi bi-tools fs-3"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Tools & Others</h3>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="badge bg-light text-dark border">Git & GitHub</span>
+                            <span class="badge bg-light text-dark border">Eclipse IDE</span>
+                            <span class="badge bg-light text-dark border">VS Code</span>
+                            <span class="badge bg-light text-dark border">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Proficiency Bars -->
+            <div class="row mt-5 justify-content-center" data-aos="fade-up" data-aos-delay="500">
+                <div class="col-lg-8">
+                    <div class="bg-surface p-4 rounded-4 shadow-sm">
+                        <h4 class="h5 mb-4 text-center">Core Competency</h4>
+                        
+                        <div class="progress-wrap mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="fw-medium">Java Development</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar custom-progress bg-primary" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-wrap mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="fw-medium">Database Management (MySQL)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar custom-progress bg-primary" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="fw-medium">Frontend (HTML, CSS, JS, Bootstrap)</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar custom-progress bg-primary" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-light-alt section-target">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="divider mx-auto mb-4"></div>
+                    <p class="text-muted">A showcase of full-stack and backend applications I've built during my academics.</p>
+                </div>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="row justify-content-center mb-4" data-aos="fade-up">
+                <div class="col-auto">
+                    <div class="btn-group project-filters" role="group" aria-label="Project Filters">
+                        <button type="button" class="btn btn-outline-primary active" data-filter="all">All</button>
+                        <button type="button" class="btn btn-outline-primary" data-filter="java">Java EE</button>
+                        <button type="button" class="btn btn-outline-primary" data-filter="web">Web Fullstack</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" id="project-grid">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4 project-item java web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 project-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="project-img-wrapper bg-dark">
+                            <!-- Placeholder - You can add actual screenshots later -->
+                            <div class="d-flex align-items-center justify-content-center h-100 text-white opacity-50 py-5">
+                                <i class="bi bi-hospital display-1"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light rounded-circle shadow-sm"><i class="bi bi-github"></i></a>
+                                <a href="#" class="btn btn-primary rounded-circle shadow-sm ms-2"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h3 class="h5 card-title fw-bold mb-0">Hospital Management System</h3>
+                            </div>
+                            <p class="card-text text-muted small mb-3">A comprehensive web application to manage hospital operations, patient records, doctor appointments, and billing.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">Java Servlets</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">JSP</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">MySQL</span>
+                            </div>
+                            <hr class="text-muted opacity-25">
+                            <ul class="list-unstyled small text-muted mb-0">
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Role-based authentication</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Doctor & Patient modules</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Interactive Dashboard</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <a href="#" class="btn btn-outline-dark btn-sm w-100 rounded-pill"><i class="bi bi-github me-1"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4 project-item java web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 project-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="project-img-wrapper bg-dark">
+                            <div class="d-flex align-items-center justify-content-center h-100 text-white opacity-50 py-5">
+                                <i class="bi bi-calendar-check display-1"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light rounded-circle shadow-sm"><i class="bi bi-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="h5 card-title fw-bold mb-2">Appointment Booking System</h3>
+                            <p class="card-text text-muted small mb-3">A generic service booking platform allowing users to schedule, reschedule, and cancel appointments with service providers.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">J2EE</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">Bootstrap 5</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">JDBC</span>
+                            </div>
+                            <hr class="text-muted opacity-25">
+                            <ul class="list-unstyled small text-muted mb-0">
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Real-time slot availability</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Admin management panel</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Email notifications (mocked)</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <a href="#" class="btn btn-outline-dark btn-sm w-100 rounded-pill"><i class="bi bi-github me-1"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4 project-item java" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 project-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="project-img-wrapper bg-dark">
+                            <div class="d-flex align-items-center justify-content-center h-100 text-white opacity-50 py-5">
+                                <i class="bi bi-flower1 display-1"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light rounded-circle shadow-sm"><i class="bi bi-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="h5 card-title fw-bold mb-2">AI Plant Care Reminder (Concept)</h3>
+                            <p class="card-text text-muted small mb-3">An application that tracks plant health and watering schedules using basic logic rules to remind users when to water specific plant types.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">Core Java</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">Swing UI</span>
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill me-1 mb-1">MySQL</span>
+                            </div>
+                            <hr class="text-muted opacity-25">
+                            <ul class="list-unstyled small text-muted mb-0">
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Custom plant database setup</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Automated notification scheduler</li>
+                                <li><i class="bi bi-arrow-right-short text-primary"></i> Plant care tips directory</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <a href="#" class="btn btn-outline-dark btn-sm w-100 rounded-pill"><i class="bi bi-github me-1"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section-padding section-target position-relative overflow-hidden">
+        <!-- Abstract Decoration -->
+        <div class="position-absolute pe-none z-0" style="top: -100px; right: -100px; opacity: 0.05;">
+            <i class="bi bi-file-earmark-person display-1" style="font-size: 20rem;"></i>
+        </div>
+        
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Resume</h2>
+                    <div class="divider mx-auto mb-4"></div>
+                    <p class="text-muted">Take a look at my qualifications, or download a copy for offline review.</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="zoom-in">
+                    <div class="resume-wrapper bg-surface p-4 p-md-5 rounded-4 shadow-lg border">
+                        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-4 pb-4 border-bottom">
+                            <div class="mb-3 mb-md-0 d-flex align-items-center">
+                                <div class="bg-primary-subtle text-primary p-3 rounded-circle me-3">
+                                    <i class="bi bi-file-pdf fs-2"></i>
+                                </div>
+                                <div>
+                                    <h3 class="h5 mb-1">Shubham_Resume_JavaDeveloper.pdf</h3>
+                                    <span class="text-muted small">Updated: Recently</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary rounded-pill px-4 btn-hover-elevate d-flex align-items-center gap-2">
+                                <i class="bi bi-download"></i> Download Resume
+                            </a>
+                        </div>
+                        
+                        <!-- Resume Preview iframe -->
+                        <div class="resume-preview w-100 rounded bg-light d-flex align-items-center justify-content-center border" style="height: 500px;">
+                            <div class="text-center text-muted">
+                                <i class="bi bi-eye mb-2 fs-1 d-block"></i>
+                                <p>To enable preview, embed an iframe pointing to your PDF.<br><code>&lt;iframe src="assets/resume.pdf" width="100%" height="100%"&gt;&lt;/iframe&gt;</code></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light-alt section-target">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="divider mx-auto mb-4"></div>
+                    <p class="text-muted">Currently looking for Java Developer roles and fresh opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                </div>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-info bg-surface p-5 rounded-4 shadow-sm h-100 border-top border-primary border-4">
+                        <h3 class="h4 mb-4">Contact Information</h3>
+                        
+                        <div class="d-flex mb-4 align-items-center contact-item">
+                            <div class="icon-box bg-primary-subtle text-primary rounded-circle d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 50px; height: 50px;">
+                                <i class="bi bi-geo-alt fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 mb-1">Location</h4>
+                                <p class="text-muted mb-0">City, State, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex mb-4 align-items-center contact-item">
+                            <div class="icon-box bg-primary-subtle text-primary rounded-circle d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 50px; height: 50px;">
+                                <i class="bi bi-envelope fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 mb-1">Email</h4>
+                                <a href="mailto:your.email@example.com" class="text-muted text-decoration-none">your.email@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4 align-items-center contact-item">
+                            <div class="icon-box bg-primary-subtle text-primary rounded-circle d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 50px; height: 50px;">
+                                <i class="bi bi-telephone fs-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 mb-1">Phone</h4>
+                                <a href="tel:+919876543210" class="text-muted text-decoration-none">+91 98765 43210</a>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+                        
+                        <h4 class="h6 mb-3">Connect Professionally</h4>
+                        <div class="d-flex gap-3 social-links">
+                            <a href="#" class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;" title="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left">
+                    <form id="contactForm" class="contact-form bg-surface p-5 rounded-4 shadow-sm needs-validation" novalidate>
+                        <h3 class="h4 mb-4">Send a Message</h3>
+                        <div class="row g-3">
+                            <div class="col-md-6 mb-3">
+                                <label for="name" class="form-label fw-medium">Your Name</label>
+                                <input type="text" class="form-control form-control-lg bg-light-alt" id="name" placeholder="John Doe" required>
+                                <div class="invalid-feedback">Please enter your name.</div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label fw-medium">Your Email</label>
+                                <input type="email" class="form-control form-control-lg bg-light-alt" id="email" placeholder="john@example.com" required>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label for="subject" class="form-label fw-medium">Subject</label>
+                                <input type="text" class="form-control form-control-lg bg-light-alt" id="subject" placeholder="Opportunity for Java Developer role" required>
+                                <div class="invalid-feedback">Please enter a subject.</div>
+                            </div>
+                            <div class="col-12 mb-4">
+                                <label for="message" class="form-label fw-medium">Message</label>
+                                <textarea class="form-control form-control-lg bg-light-alt" id="message" rows="5" placeholder="Hello Shubham, we would like to interview you for..." required></textarea>
+                                <div class="invalid-feedback">Please write a message.</div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 btn-hover-elevate w-100 w-md-auto d-flex align-items-center justify-content-center gap-2">
+                                    <i class="bi bi-send"></i> Send Message
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Success Message Toast/Alert (Hidden by default) -->
+                        <div id="formSuccess" class="alert alert-success mt-4 d-none mb-0" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i> Message sent successfully! I will get back to you soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 text-center bg-dark text-white position-relative">
+        <!-- Floating scroll to top button -->
+        <a href="#hero" class="btn btn-primary rounded-circle scroll-top d-flex align-items-center justify-content-center shadow" aria-label="Scroll to top" id="scrollTopBtn">
+            <i class="bi bi-arrow-up"></i>
+        </a>
+        
+        <div class="container">
+            <h2 class="h4 fw-bold mb-3">&lt;Shubham /&gt;</h2>
+            <p class="text-white-50 mb-4 max-w-500 mx-auto">Building robust backend systems and beautiful web interfaces. Available for placements and junior developer roles.</p>
+            
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="#" class="text-white bg-white bg-opacity-10 rounded-circle p-2 d-flex align-items-center justify-content-center footer-social" style="width: 40px; height: 40px; transition: all 0.3s;"><i class="bi bi-github"></i></a>
+                <a href="#" class="text-white bg-white bg-opacity-10 rounded-circle p-2 d-flex align-items-center justify-content-center footer-social" style="width: 40px; height: 40px; transition: all 0.3s;"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="text-white bg-white bg-opacity-10 rounded-circle p-2 d-flex align-items-center justify-content-center footer-social" style="width: 40px; height: 40px; transition: all 0.3s;"><i class="bi bi-envelope"></i></a>
+            </div>
+            
+            <hr class="border-secondary opacity-50 mb-4">
+            
+            <p class="small mb-0 text-white-50">
+                &copy; <span id="currentYear"></span> Shubham. All rights reserved. <br class="d-md-none">
+                <span class="d-none d-md-inline px-2">|</span> Designed with <i class="bi bi-heart-fill text-danger mx-1"></i>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animations JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
